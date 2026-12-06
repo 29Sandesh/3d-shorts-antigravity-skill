@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+﻿#!/usr/bin/env bash
 # Installs everything the 3d-short skill needs: Blender (>= 4.2), ffmpeg, a Python venv with the engine's packages,
 # and the free Piper voice model.  macOS (Homebrew) and Linux (apt) are supported; Windows uses install.ps1.
 #

@@ -1,6 +1,6 @@
-# Example prompts and how each becomes a Short
+﻿# Example prompts and how each becomes a Short
 
-Say any of these (or your own topic) to Claude Code inside this repo:
+Say any of these (or your own topic) to Google Antigravity inside this repo:
 
 | Prompt | Hero | Reveal | Four stages | Flow colours |
 |---|---|---|---|---|

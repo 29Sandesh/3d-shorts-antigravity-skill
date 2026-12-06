@@ -1,4 +1,4 @@
-# Look - "Studio Glow"
+﻿# Look - "Studio Glow"
 
 One generic look for every topic. It is defined in `engine/blender/studio.py` (3D) and `engine/overlay/draw.py` (2D); you rarely change it.
 The goal: a silver, realistic-but-simple object floating in a dark teal studio, opened up so the viewer sees the mechanism, with glowing coloured lines showing what moves through it.

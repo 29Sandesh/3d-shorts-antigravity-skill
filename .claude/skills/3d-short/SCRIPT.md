@@ -1,4 +1,4 @@
-# Script - 100-140 words, 35-45 seconds
+﻿# Script - 100-140 words, 35-45 seconds
 
 Narration is spoken by a text-to-speech voice at about 3.4 words a second, so **140 words = about 37 s** with the default voice
 (the demo script is 140 words / 37.1 s). Under 90 words feels thin; over 150 breaks the 45 s target.

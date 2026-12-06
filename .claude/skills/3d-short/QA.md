@@ -1,4 +1,4 @@
-# QA - before you show anything
+﻿# QA - before you show anything
 
 Do the draft pass on `out/<slug>/draft/contact.jpg` (open the image) and the final pass on `short.mp4`.
 Fix anything that fails and re-render; say what you fixed. Never say "looks good" without having opened the contact sheet.

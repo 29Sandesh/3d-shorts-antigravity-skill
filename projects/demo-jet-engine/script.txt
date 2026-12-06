@@ -1,4 +1,4 @@
-# How a jet engine works - one narration line per line
+﻿# How a jet engine works - one narration line per line
 How does a jet engine push a plane across an ocean? It is mostly one very clever tube.
 First, a giant fan sucks in air. Most of it simply flows around the outside.
 The rest dives into the compressor, where rows of blades squeeze it to a fraction of its size.

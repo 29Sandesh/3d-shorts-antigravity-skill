@@ -1,4 +1,4 @@
----
+﻿---
 name: 3d-short
 description: Make a finished vertical 3D explainer Short (1080x1920, 30 fps, ~40 s MP4 with voice, captions, labels and music) from one prompt such as "make a Short about how a jet engine works". Builds a stylized 3D object in Blender, opens it up (cutaway, X-ray or exploded view), animates flow lines, adds a free local voice and a mixed soundtrack. Use when the user asks for a 3D short, a "how does X work" Short, a cutaway / exploded-view animation, or a Blender explainer video.
 ---

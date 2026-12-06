@@ -1,4 +1,4 @@
-# Workflow - exact steps and commands
+﻿# Workflow - exact steps and commands
 
 Run every command from the repo root. Use the venv python: `.venv/bin/python` (Windows `.venv\Scripts\python.exe`); below it is written `python`.
 

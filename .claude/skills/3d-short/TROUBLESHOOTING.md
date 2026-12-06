@@ -1,4 +1,4 @@
-# Troubleshooting
+﻿# Troubleshooting
 
 Start with `python engine/setup/doctor.py` - it names what is missing and the fix.
 

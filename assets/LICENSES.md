@@ -1,4 +1,4 @@
-# Third-party assets and tools
+﻿# Third-party assets and tools
 
 Everything in this repository's code is MIT (see `LICENSE`). Third-party material:
 
