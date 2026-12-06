@@ -1,4 +1,4 @@
-﻿# 3d-shorts-skill
+﻿# 3D Mechanical Explainer Shorts — Antigravity Free Skill
 
 A [Google Antigravity](https://Antigravity.com/Antigravity-code) skill that turns one sentence into a finished vertical 3D explainer Short.
 
