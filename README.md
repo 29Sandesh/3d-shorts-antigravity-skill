@@ -110,3 +110,6 @@ Default: free Piper `en_US-libritts_r-medium` (CC BY 4.0). Optional nicer voices
 ## Licence
 
 Code: MIT. Fonts and voice have their own licences - see `assets/LICENSES.md`.
+
+## Credits
+Adapted and converted for **Google Antigravity** from the original repository: [https://github.com/RishiGitH/3d-shorts-claude-skill](https://github.com/RishiGitH/3d-shorts-claude-skill).
