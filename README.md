@@ -17,13 +17,13 @@ Everything runs on your own computer. No account, no API key, no cloud render.
 
 ## See what it makes
 
-This is the demo Short (`projects/demo-jet-engine`), made from the prompt above - 37 seconds, 1080x1920, voice, captions and music included.
+This is the **60-second demo Short** (`How a jet engine works`), rendered locally in **Blender 5.3 EEVEE** — 60 seconds, 9:16 vertical, with cutaway/X-ray/exploded views, glowing flow lines, voiceover, labels, captions, and soundtrack included.
 
 <p align="center">
-  <a href="docs/demo/jet-engine.mp4"><img src="docs/demo/jet-engine-preview.gif" alt="Preview of the jet engine Short (click for the full video with sound)" width="300"></a>
+  <a href="docs/demo/jet-engine-60s.mp4"><img src="docs/demo/jet-engine-60s-preview.gif" alt="Preview of the 60s jet engine Short (click for the full video with sound)" width="300"></a>
 </p>
 
-**[Watch the full Short with sound (jet-engine.mp4)](docs/demo/jet-engine.mp4)** - click, then press play. The voice is the free local Piper voice.
+**[▶ Watch the full 60s Short with sound (jet-engine-60s.mp4)](docs/demo/jet-engine-60s.mp4)** — click, then press play. *(Also included: [37s original cut](docs/demo/jet-engine.mp4).)*
 
 ## Why this format
 
